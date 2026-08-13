@@ -1,3 +1,5 @@
+
+
 # How to create a minimal backend API service using Dart Frog with MySQL database
 
 ---
@@ -35,10 +37,10 @@ At this point, dart_frog should be available. You can verify by running dart_fro
 dart_frog create name_of_your_project
 ```
 
-Now you have one more package to install for MySQL connection
+Now you have one more package to install for MySQL connection. Run the following command in your terminal:
 
-```dart
-mysql_client: ^0.0.25
+```bash
+dart pub add mysql1:^0.20.0 mysql_client:^0.0.25
 ```
 
 Remember:- dart_frog dependency will already be available when you create the project using CLI
